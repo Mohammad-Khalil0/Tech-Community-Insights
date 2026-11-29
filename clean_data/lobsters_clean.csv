@@ -4486,3 +4486,8 @@ ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers,1,2,https://o
 BugStage - Git web server and discussions board for single-maintainers,6,1,https://bugstage.dev,https://lobste.rs/s/eri4yk,telemachus,,2026-11-29 04:47:40,['vcs'],eri4yk,hot,lobsters
 How I came to write THAT paper with Leslie Lamport,2,0,https://lawrencecpaulson.github.io/2026/08/21/Lamport.html,https://lobste.rs/s/h1pcxa,ahelwer,,2026-11-29 04:47:40,"['formalmethods', 'plt']",h1pcxa,hot,lobsters
 Verified Garbage: An experimental formally verified cryptography library,3,0,https://verified-garbage.dev/posts/announcing-verified-garbage/,https://lobste.rs/s/jmjpzz,nelhage,,2026-11-29 04:47:40,"['assembly', 'cryptography', 'formalmethods']",jmjpzz,hot,lobsters
+I wrote a (free) book on Quantum Computing for Software Engineers,5,0,https://leanpub.com/quantum-computing-for-software-engineers,https://lobste.rs/s/abzfxx,freetonik,,2026-11-29 14:48:55,['compsci'],abzfxx,hot,lobsters
+Go proposal tracker,7,1,https://antonz.org/go-proposals/,https://lobste.rs/s/rrfyeb,cgrinds,,2026-11-29 14:48:55,['go'],rrfyeb,hot,lobsters
+So You Want to Build a Mainstream Formally Verifiable Language,6,4,https://danilafe.com/blog/verifiable_language/,https://lobste.rs/s/rybx0k,matmat,,2026-11-29 14:48:55,['plt'],rybx0k,hot,lobsters
+Minimum Square Partridge Packing with MiniZinc,2,0,https://zayenz.se/blog/post/minimizing-partridge-packing/,https://lobste.rs/s/sou4rd,mzl,,2026-11-29 14:48:55,['programming'],sou4rd,hot,lobsters
+AT Protocol Spaces: A Field Guide,2,0,https://atproto.how/atproto-spaces-field-guide,https://lobste.rs/s/eyiwej,diktomat,,2026-11-29 14:48:55,"['api', 'book']",eyiwej,hot,lobsters
