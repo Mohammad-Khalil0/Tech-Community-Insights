@@ -11153,3 +11153,20 @@ Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4,113,57,https:/
 Looped Models are Fast Multi-Token Predictors,75,12,https://arxiv.org/abs/2611.33896,2026-11-30 05:22:14,hacker_news
 Emulator for Symbolics XL-1200 Lisp machine,3,1,https://unya.github.io/xl1200-emu/,2026-11-30 05:22:14,hacker_news
 Historic Great Lakes Bulker Departs for Boneyard,4,0,https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard,2026-11-30 05:22:14,hacker_news
+"Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",430,250,https://github.com/QuixiAI/nvdriver,2026-11-30 17:54:23,hacker_news
+I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes),353,122,https://weights-as-code.pages.dev/,2026-11-30 17:54:23,hacker_news
+US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud,45,26,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,2026-11-30 17:54:23,hacker_news
+"Roc version 0.1.0, eight years in the making",315,60,https://rtfeldman.com/roc-0.1.0,2026-11-30 17:54:23,hacker_news
+Compare AI models side by side in a spreadsheet format,5,0,https://gentable.ai/,2026-11-30 17:54:23,hacker_news
+Uncovering Hidden TCP Throttling in the Linux Kernel,158,12,https://www.cdn77.com/blog/debugging-nginx-linux-contribution,2026-11-30 17:54:24,hacker_news
+AlexNot is a pure-symbolic ARC-AGI-1/2 solver,136,21,https://ncase.me/alexnot-paper/AlexNot2026.pdf,2026-11-30 17:54:24,hacker_news
+People report Claude sabotages any ML-related projects/tasks,835,266,https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/,2026-11-30 17:54:24,hacker_news
+"Artex, go hack yourself: How we got RCE in ARTEX",5,0,https://baldur.dk/blog/artex-go-hack-yourself/,2026-11-30 17:54:24,hacker_news
+The TV Mahjong Game: Straight and to the Point,33,1,https://nicole.express/2026/girlfriend-mode-activated.html,2026-11-30 17:54:24,hacker_news
+Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system,102,41,https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html,2026-11-30 17:54:24,hacker_news
+"Open-source, GPU-first EM simulation and automated meshing for KiCad",57,5,https://github.com/0xSufi/fieldforge,2026-11-30 17:54:24,hacker_news
+Zen of Palm (2003) [pdf],75,19,https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf,2026-11-30 17:54:25,hacker_news
+The state of Rust allocators in 2026: stabilised,182,74,https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/,2026-11-30 17:54:25,hacker_news
+Cloth Simulation with XBPD,50,17,https://ricar.do/2026/11/26/cloth-sim.html,2026-11-30 17:54:25,hacker_news
+Universal 3D nanoscale assembly with DNA polycubes,58,8,https://www.science.org/doi/10.1126/scirobotics.aeh7974,2026-11-30 17:54:25,hacker_news
+Letter to a Junior Technical Writer,60,41,https://passo.uno/letter-to-a-junior-tech-writer/,2026-11-30 17:54:26,hacker_news
