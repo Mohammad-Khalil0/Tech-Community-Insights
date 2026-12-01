@@ -4521,3 +4521,9 @@ Uncovering Hidden TCP Throttling in the Linux Kernel,5,0,https://www.cdn77.com/b
 Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free,4,0,https://www.cs.cmu.edu/learn/index,https://lobste.rs/s/nahfmq,asteroid,,2026-11-30 17:54:19,"['compsci', 'education']",nahfmq,hot,lobsters
 How Immutable is Your Immutable Root of Trust?,1,0,https://danielmangum.com/posts/how-immutable-rot/,https://lobste.rs/s/f3putv,hasheddan,,2026-11-30 17:54:19,"['hardware', 'security']",f3putv,hot,lobsters
 The Contributor Pledge,5,0,https://nesbitt.io/2026/11/30/the-contributor-pledge.html,https://lobste.rs/s/sohgep,twp,,2026-11-30 17:54:19,['culture'],sohgep,hot,lobsters
+Now It Can Be Told,39,20,https://scottaaronson.blog/?p=10405,https://lobste.rs/s/jm6vtf,aphaelion,,2026-12-01 08:13:15,['cryptography'],jm6vtf,hot,lobsters
+Initial Assessment of Anthropic’s Findings on Lattice Cryptography,12,6,https://cirg.org/statements/1/,https://lobste.rs/s/zoulel,winter,,2026-12-01 08:13:15,['cryptography'],zoulel,hot,lobsters
+Advent of Proof 2026 Edition,9,0,https://typesig.pl/2026/11/21/advent-of-proof-2026.html,https://lobste.rs/s/k2tzvi,lorenzleutgeb,,2026-12-01 08:13:15,['formalmethods'],k2tzvi,hot,lobsters
+usb2shell: Root on Linux from a USB Plug-In,8,2,https://www.usb2shell.com/,https://lobste.rs/s/mwpze1,kriive,,2026-12-01 08:13:15,['security'],mwpze1,hot,lobsters
+OLAP style reporting on DuckDB files,4,0,https://markwylde.com/quackui/,https://lobste.rs/s/gmtm9a,markwylde,,2026-12-01 08:13:15,['databases'],gmtm9a,hot,lobsters
+Writing a primitive Forth in JavaScript (2024),1,0,https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/,https://lobste.rs/s/sc4p3j,abhin4v,,2026-12-01 08:13:15,"['concatenative', 'javascript']",sc4p3j,hot,lobsters
