@@ -4527,3 +4527,23 @@ Advent of Proof 2026 Edition,9,0,https://typesig.pl/2026/11/21/advent-of-proof-2
 usb2shell: Root on Linux from a USB Plug-In,8,2,https://www.usb2shell.com/,https://lobste.rs/s/mwpze1,kriive,,2026-12-01 08:13:15,['security'],mwpze1,hot,lobsters
 OLAP style reporting on DuckDB files,4,0,https://markwylde.com/quackui/,https://lobste.rs/s/gmtm9a,markwylde,,2026-12-01 08:13:15,['databases'],gmtm9a,hot,lobsters
 Writing a primitive Forth in JavaScript (2024),1,0,https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/,https://lobste.rs/s/sc4p3j,abhin4v,,2026-12-01 08:13:15,"['concatenative', 'javascript']",sc4p3j,hot,lobsters
+The Big List of Slop,121,24,https://ohadravid.github.io/posts/2026-11-list-of-slop/,https://lobste.rs/s/5kmyma,ohrv,,2026-12-02 09:50:40,['practices'],5kmyma,hot,lobsters
+Take care redacting WebP images,14,1,https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html,https://lobste.rs/s/pyhph5,thombles,,2026-12-02 09:50:40,"['graphics', 'privacy']",pyhph5,hot,lobsters
+Tecolot - Native terminal for macOS,38,3,https://tecolot.com/,https://lobste.rs/s/ayjx8b,atmosx,,2026-12-02 09:50:40,['mac'],ayjx8b,hot,lobsters
+“…and the proof is checked in Lean”,67,22,https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/,https://lobste.rs/s/bmrool,freddyb,,2026-12-02 09:50:40,['formalmethods'],bmrool,hot,lobsters
+ty 1.0: an extremely fast Python type checker and language server,59,6,https://astral.sh/blog/ty-1.0,https://lobste.rs/s/iwhqyc,bezdomni,,2026-12-02 09:50:40,"['python', 'release']",iwhqyc,hot,lobsters
+Killed any mutants lately?,20,10,https://entropicthoughts.com/killed-any-mutants-recently,https://lobste.rs/s/t9cnft,kqr,,2026-12-02 09:50:40,['testing'],t9cnft,hot,lobsters
+age and post-quantum cryptography,56,5,https://age-encryption.org/pq-warning,https://lobste.rs/s/r3jksp,asymmetric,,2026-12-02 09:50:40,"['cryptography', 'security']",r3jksp,hot,lobsters
+ATProto's private data protocol is now in beta,24,4,https://atproto.com/blog/the-spaces-public-beta-is-now-live,https://lobste.rs/s/jzpnds,mykiwi,,2026-12-02 09:50:40,"['api', 'privacy', 'release']",jzpnds,hot,lobsters
+Hare 0.26.3 released,13,0,https://harelang.org/blog/2026-12-01-hare-0.26.3-released/,https://lobste.rs/s/ilslmt,seb,,2026-12-02 09:50:40,"['programming', 'release']",ilslmt,hot,lobsters
+NESDev Compo '26,9,5,https://itch.io/jam/nesdev-compo-2026,https://lobste.rs/s/lxrinx,JordiGH,,2026-12-02 09:50:40,"['games', 'retrocomputing']",lxrinx,hot,lobsters
+Introducing Laravel Rust,9,6,https://laravel.com/blog/introducing-laravel-for-rust,https://lobste.rs/s/olmjh7,ajeetdsouza,,2026-12-02 09:50:40,"['rust', 'web']",olmjh7,hot,lobsters
+Trace a recursive DNS lookup in your browser,15,1,https://dunin.dundns.eu/,https://lobste.rs/s/owumrh,amir,,2026-12-02 09:50:40,['networking'],owumrh,hot,lobsters
+FizzBuzz at the Frontier: Humans Need Not Apply,1,3,https://kirancodes.me/posts/log-fizzbuzz-frontier.html,https://lobste.rs/s/gvpcsn,kirancodes,,2026-12-02 09:50:40,"['ai', 'formalmethods', 'performance']",gvpcsn,hot,lobsters
+Shokado GPU Compiler Infrastructure,4,0,https://shokado.org/,https://lobste.rs/s/dxno7i,MaskRay,,2026-12-02 09:50:40,['compilers'],dxno7i,hot,lobsters
+DDD-3.5.0 - Debugger GUI released,3,0,https://sourceware.org/pipermail/gdb/2026-December/052392.html,https://lobste.rs/s/rqzjdt,epilys,,2026-12-02 09:50:40,"['debugging', 'release']",rqzjdt,hot,lobsters
+Advent of Sysadmin 2026,4,1,https://sadservers.com/advent2026,https://lobste.rs/s/7fwlip,lorn,,2026-12-02 09:50:40,"['databases', 'devops', 'security']",7fwlip,hot,lobsters
+The Cabinet of Keyboard Curiosities,1,0,https://www.datagubbe.se/keycurcab/,https://lobste.rs/s/m91a8e,kryptiskt,,2026-12-02 09:50:40,['hardware'],m91a8e,hot,lobsters
+A design for a mechanical computer,10,1,https://timhutton.github.io/2026/11/30/mechanical-computer.html,https://lobste.rs/s/uxlier,fanf,,2026-12-02 09:50:40,"['art', 'hardware']",uxlier,hot,lobsters
+Advent of microarchitecture,5,0,https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc,https://lobste.rs/s/9m96am,abareplace,,2026-12-02 09:50:40,"['hardware', 'video']",9m96am,hot,lobsters
+Langium is an open source language engineering tool with first-class support for the Language Server Protocol,2,0,https://langium.org/,https://lobste.rs/s/1gxnep,vladislavp,,2026-12-02 09:50:40,"['compilers', 'compsci']",1gxnep,hot,lobsters
