@@ -4589,3 +4589,11 @@ An OS with no threads - The Actor Model,23,8,https://www.timdbg.com/posts/dbgos-
 Odin Just Broke Its ABI (On Purpose),6,1,https://youtu.be/OC0j7A2hn3A,https://lobste.rs/s/wqttkg,heavyrain266,,2026-12-04 20:08:05,"['plt', 'video']",wqttkg,hot,lobsters
 The future of Lume,2,0,https://lume.land/blog/posts/lume-4/,https://lobste.rs/s/nbq8tf,FedericoSchonborn,,2026-12-04 20:08:05,"['nodejs', 'web']",nbq8tf,hot,lobsters
 "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser",1,0,https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/,https://lobste.rs/s/i5xgee,mtlynch,,2026-12-04 20:08:05,['freebsd'],i5xgee,hot,lobsters
+Post-Quantum GitHub SSH,62,11,https://bauer.codes/post/2026/12/post-quantum-github-ssh/,https://lobste.rs/s/xibh7v,pmbauer,,2026-12-05 05:24:25,['security'],xibh7v,hot,lobsters
+ASCII Validation from 2.5 to 114 GB/s with SIMD,5,3,https://modulovalue.com/blog/vectorizing-ascii-decoding/,https://lobste.rs/s/1xfdnt,modulovalue,,2026-12-05 05:24:25,['performance'],1xfdnt,hot,lobsters
+Package Conflict Management and Build System Documentation,13,0,https://ziglang.org/devlog/2026/#2026-12-04,https://lobste.rs/s/m0ralg,liberty,,2026-12-05 05:24:25,['zig'],m0ralg,hot,lobsters
+Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta,4,5,https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta,https://lobste.rs/s/3uef4o,WilhelmVonWeiner,,2026-12-05 05:24:25,['security'],3uef4o,hot,lobsters
+"luaj, an implementation of Lua for JVM/J2ME",7,0,http://luaj.org/luaj/3.0/README.html,https://lobste.rs/s/ynzpcm,two,,2026-12-05 05:24:25,"['compilers', 'java', 'lua', 'mobile']",ynzpcm,hot,lobsters
+Towards Proof of Authorship,3,3,https://evancz.dev/towards-proof-of-authorship,https://lobste.rs/s/emsxni,lenny,,2026-12-05 05:24:25,"['hardware', 'law', 'plt']",emsxni,hot,lobsters
+"A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",3,0,https://polyproto.org/blog/2026/12/04/pqc-situation,https://lobste.rs/s/uir4sf,FedericoSchonborn,,2026-12-05 05:24:25,"['distributed', 'security']",uir4sf,hot,lobsters
+ZX Spectrum Next: why the Speccy still has a future,1,0,https://www.spritefountain.com/zx-spectrum-next/,https://lobste.rs/s/cujf0y,lproven,,2026-12-05 05:24:25,['retrocomputing'],cujf0y,hot,lobsters
