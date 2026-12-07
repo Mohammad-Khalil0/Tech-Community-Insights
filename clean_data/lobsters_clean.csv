@@ -4621,3 +4621,5 @@ Intel Hyper-Threading bug in multiple Core CPU generations,11,5,https://www.note
 "For random numbers on the GPU, encrypt a counter",7,11,https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/,https://lobste.rs/s/hsfd0y,fanf,,2026-12-06 23:46:40,['programming'],hsfd0y,hot,lobsters
 Create your own TLA+ tools,1,0,https://ahelwer.ca/post/2026-12-06-tla-tutorial/,https://lobste.rs/s/l0hqnc,ahelwer,,2026-12-06 23:46:40,['formalmethods'],l0hqnc,hot,lobsters
 Expert commentaries on AI-generated mathematical proofs,1,1,https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf,https://lobste.rs/s/msspgy,jo3_l,,2026-12-06 23:46:40,"['math', 'pdf']",msspgy,hot,lobsters
+Avent of TinyGo: //go:inline,2,0,https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline,https://lobste.rs/s/8cy20r,carlana,,2026-12-07 05:25:16,['go'],8cy20r,hot,lobsters
+NixOS is not just a distro — it's a manifesto,0,2,https://r1w1s1.github.io/articles/nixos-manifesto/,https://lobste.rs/s/i0afzx,r1w1s1,,2026-12-07 05:25:16,"['culture', 'linux', 'nix']",i0afzx,hot,lobsters
