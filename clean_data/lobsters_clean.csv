@@ -4663,3 +4663,15 @@ Life in the fastlanes (2024),1,0,https://spiraldb.com/blog/life-in-the-fastlanes
 Who compiled the compiler? Verifying the OCaml bootstrap,17,0,https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/,https://lobste.rs/s/nx1gyj,tjammer,,2026-12-09 03:06:17,"['ml', 'plt']",nx1gyj,hot,lobsters
 Making rustc faster with TPDE,10,2,https://technop.org/blog/tpde/,https://lobste.rs/s/xtgdzi,itamarst,,2026-12-09 03:06:17,"['performance', 'rust']",xtgdzi,hot,lobsters
 Inside the Intel 8087 chip: logarithm algorithms,9,0,http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html,https://lobste.rs/s/g2hqby,calvin,,2026-12-09 03:06:17,"['hardware', 'historical', 'reversing']",g2hqby,hot,lobsters
+Proofs for free,33,9,https://elm-lang.org/news/proofs-for-free,https://lobste.rs/s/rdrc21,giacomo_cavalieri,,2026-12-09 19:45:28,['programming'],rdrc21,hot,lobsters
+Installing NetBSD 11.1 on a HP Jornada 680 in 2026,18,7,https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/,https://lobste.rs/s/vsm96n,draga79,,2026-12-09 19:45:28,"['netbsd', 'retrocomputing']",vsm96n,hot,lobsters
+"Neovim 0.13: Multicursor, Remote-SSH, vim.async",7,0,https://neovim.io/news/release-0.13/,https://lobste.rs/s/caqnj4,lukasmwerner,,2026-12-09 19:45:28,['editors'],caqnj4,hot,lobsters
+NemesIIS: The Path to RCE in Microsoft IIS,10,2,https://www.slcyber.io/research/nemesiis-writeup,https://lobste.rs/s/dqqbh4,buherator,,2026-12-09 19:45:28,['security'],dqqbh4,hot,lobsters
+Deriving Transducers,4,1,https://jnkr.tech/blog/deriving-transducers,https://lobste.rs/s/undly4,nemin,,2026-12-09 19:45:28,['plt'],undly4,hot,lobsters
+Solving the k8s-1m Problem,3,1,https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/,https://lobste.rs/s/qvrmpd,doublej472,,2026-12-09 19:45:28,['performance'],qvrmpd,hot,lobsters
+Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies,3,0,https://arxiv.org/abs/2612.13694,https://lobste.rs/s/qg0sap,dnaq,,2026-12-09 19:45:28,['cryptography'],qg0sap,hot,lobsters
+Managing Ubuntu desktops,2,1,https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html,https://lobste.rs/s/pwlb3c,ggpsv,,2026-12-09 19:45:28,['linux'],pwlb3c,hot,lobsters
+Hologram v0.13: R.I.P. Loading Spinner,1,0,https://hologram.page/blog/hologram-v0-13,https://lobste.rs/s/o9d9yn,ankhers,,2026-12-09 19:45:28,"['elixir', 'programming']",o9d9yn,hot,lobsters
+Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad,11,0,https://web.eecs.umich.edu/~paulgrub/essay.html,https://lobste.rs/s/fibogi,runxiyu,,2026-12-09 19:45:28,"['ai', 'cryptography', 'law', 'rant']",fibogi,hot,lobsters
+Hardware State Read-Out in Kernel Mode-Setting (KMS),1,0,https://www.mripard.dev/2026/12/09/drm-state-readout.html,https://lobste.rs/s/i6eqse,jorsk,,2026-12-09 19:45:28,['linux'],i6eqse,hot,lobsters
+A homebrew 16K Sord M5 cartridge board,4,0,https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html,https://lobste.rs/s/99gsup,classichasclass,,2026-12-09 19:45:28,"['hardware', 'retrocomputing']",99gsup,hot,lobsters
