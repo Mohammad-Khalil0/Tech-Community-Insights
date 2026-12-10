@@ -4675,3 +4675,16 @@ Hologram v0.13: R.I.P. Loading Spinner,1,0,https://hologram.page/blog/hologram-v
 Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad,11,0,https://web.eecs.umich.edu/~paulgrub/essay.html,https://lobste.rs/s/fibogi,runxiyu,,2026-12-09 19:45:28,"['ai', 'cryptography', 'law', 'rant']",fibogi,hot,lobsters
 Hardware State Read-Out in Kernel Mode-Setting (KMS),1,0,https://www.mripard.dev/2026/12/09/drm-state-readout.html,https://lobste.rs/s/i6eqse,jorsk,,2026-12-09 19:45:28,['linux'],i6eqse,hot,lobsters
 A homebrew 16K Sord M5 cartridge board,4,0,https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html,https://lobste.rs/s/99gsup,classichasclass,,2026-12-09 19:45:28,"['hardware', 'retrocomputing']",99gsup,hot,lobsters
+This Month in Redox - November 2026,16,7,https://www.redox-os.org/news/this-month-261130/,https://lobste.rs/s/ojdbod,gnafuthegreat,,2026-12-10 12:14:59,"['osdev', 'rust']",ojdbod,hot,lobsters
+Building a home wifi router,18,2,https://www.youtube.com/watch?v=XJ351LOvpf0,https://lobste.rs/s/jp9nh6,bmh,,2026-12-10 12:14:59,"['networking', 'video']",jp9nh6,hot,lobsters
+Why UUIDs won't protect your secrets,13,1,https://alexsci.com/blog/uuids-and-idor/,https://lobste.rs/s/ficuzz,gavinmorrow,,2026-12-10 12:14:59,['security'],ficuzz,hot,lobsters
+PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly,5,0,https://notatallshaw.dev/specifiers/,https://lobste.rs/s/i2wu0b,azhenley,,2026-12-10 12:14:59,['python'],i2wu0b,hot,lobsters
+GPUI Has Its Own Repository,2,3,https://zed.dev/blog/gpui-own-repository,https://lobste.rs/s/qk4vuv,diktomat,,2026-12-10 12:14:59,['rust'],qk4vuv,hot,lobsters
+"Why Nobody Made C Memory Safe, Until Now",4,0,https://www.youtube.com/watch?v=_SGloEchcog,https://lobste.rs/s/e3739j,rcalixte,,2026-12-10 12:14:59,"['c', 'plt', 'video']",e3739j,hot,lobsters
+Systems & Specs,7,0,https://people.csail.mit.edu/rachit/post/specs/,https://lobste.rs/s/fsmvdh,notypes,,2026-12-10 12:14:59,['formalmethods'],fsmvdh,hot,lobsters
+What type of UUID should I use? (2025),7,2,https://owl.billpg.com/what-type-of-uuid-should-i-use/,https://lobste.rs/s/qvajns,gavinmorrow,,2026-12-10 12:14:59,"['databases', 'distributed']",qvajns,hot,lobsters
+Et tu .NET?,5,2,https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html,https://lobste.rs/s/uq89wc,Garbi,,2026-12-10 12:14:59,['security'],uq89wc,hot,lobsters
+Welcome to the all new Bluefin,7,0,https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/,https://lobste.rs/s/t6xnxf,colindean,,2026-12-10 12:14:59,"['linux', 'release']",t6xnxf,hot,lobsters
+"Made by humans, for humans",1,5,https://idlip.in/log/made-by-humans/,https://lobste.rs/s/wymcc8,idlip,,2026-12-10 12:14:59,"['culture', 'philosophy']",wymcc8,hot,lobsters
+"Cheerio, _pyio",1,0,https://hugovk.dev/blog/2026/cheerio-pyio/,https://lobste.rs/s/ywxsxr,ubernostrum,,2026-12-10 12:14:59,['python'],ywxsxr,hot,lobsters
+"Rebuild What, Exactly?",0,0,https://samhenri.gold/blog/20261209-rebuild-what-exactly/,https://lobste.rs/s/d11dew,krinkle,,2026-12-10 12:14:59,"['ai', 'ios', 'mac']",d11dew,hot,lobsters
