@@ -4688,3 +4688,22 @@ Welcome to the all new Bluefin,7,0,https://docs.projectbluefin.io/blog/welcome-t
 "Made by humans, for humans",1,5,https://idlip.in/log/made-by-humans/,https://lobste.rs/s/wymcc8,idlip,,2026-12-10 12:14:59,"['culture', 'philosophy']",wymcc8,hot,lobsters
 "Cheerio, _pyio",1,0,https://hugovk.dev/blog/2026/cheerio-pyio/,https://lobste.rs/s/ywxsxr,ubernostrum,,2026-12-10 12:14:59,['python'],ywxsxr,hot,lobsters
 "Rebuild What, Exactly?",0,0,https://samhenri.gold/blog/20261209-rebuild-what-exactly/,https://lobste.rs/s/d11dew,krinkle,,2026-12-10 12:14:59,"['ai', 'ios', 'mac']",d11dew,hot,lobsters
+A 10x faster Hebrew Date algorithm,28,5,https://www.benjoffe.com/fast-hebrew-date,https://lobste.rs/s/kv2avv,benjoffe,,2026-12-11 08:46:43,"['c++', 'performance']",kv2avv,hot,lobsters
+Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium,70,19,https://blog.cloudflare.com/1111-withdrawal-from-belgium/,https://lobste.rs/s/ezlwzo,robalex,,2026-12-11 08:46:43,"['law', 'networking']",ezlwzo,hot,lobsters
+libexpat and Sorona.xyz are not on the same team,64,11,https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/,https://lobste.rs/s/dybvkn,hanno,,2026-12-11 08:46:43,['security'],dybvkn,hot,lobsters
+The x86-64 levels do not match the hardware,46,11,https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/,https://lobste.rs/s/bgxpyc,fanf,,2026-12-11 08:46:43,['assembly'],bgxpyc,hot,lobsters
+Formal Methods Theater,20,4,https://buttondown.com/hillelwayne/archive/formal-methods-theater/,https://lobste.rs/s/dzwut4,fanf,,2026-12-11 08:46:43,['formalmethods'],dzwut4,hot,lobsters
+Unpatched critical vulnerabilities in orjson,43,9,https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/,https://lobste.rs/s/ovxbaa,jo3_l,,2026-12-11 08:46:43,"['python', 'security']",ovxbaa,hot,lobsters
+nix quiz,21,7,https://figsoda.github.io/nix-quiz/,https://lobste.rs/s/lcytmk,figsoda,,2026-12-11 08:46:43,['nix'],lcytmk,hot,lobsters
+"God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",33,2,https://eaton-works.com/2026/12/10/god-mode-at-the-border/,https://lobste.rs/s/bxl8wi,unlobito,,2026-12-11 08:46:43,['security'],bxl8wi,hot,lobsters
+GitLab Pushes a Prompt Injection to Every Instance,13,0,https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/,https://lobste.rs/s/ujrfur,dhruvp,,2026-12-11 08:46:43,['security'],ujrfur,hot,lobsters
+VAGUE Desktop Project,19,2,https://vague-desktop.org/,https://lobste.rs/s/loe1wi,lorddimwit,,2026-12-11 08:46:43,['unix'],loe1wi,hot,lobsters
+1.111B Class .xyz domains,2,0,https://gowtham.dev/blog/1-111-class.html,https://lobste.rs/s/w2b0wx,gowthamgts,,2026-12-11 08:46:43,"['networking', 'web']",w2b0wx,hot,lobsters
+Breaking HDCP 2.x - Keys in the Firmware,3,2,https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html,https://lobste.rs/s/tzufw2,videah,,2026-12-11 08:46:43,"['reversing', 'security']",tzufw2,hot,lobsters
+Rust Tokio Mutex vs Std Mutex: It's not about performance,8,4,https://pdiffley.dev/blog/rust_tokio_vs_std_mutex,https://lobste.rs/s/fkkro7,smoores,,2026-12-11 08:46:43,['rust'],fkkro7,hot,lobsters
+Formal verification of Elixir's set-theoretic types,34,0,https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types,https://lobste.rs/s/inzmh7,thomas0,,2026-12-11 08:46:43,"['elixir', 'formalmethods']",inzmh7,hot,lobsters
+Post-quantum MLS,14,0,https://blog.phoenixrd.com/post-quantum-mls/,https://lobste.rs/s/tcqbhl,boxdot,,2026-12-11 08:46:43,"['cryptography', 'privacy']",tcqbhl,hot,lobsters
+"The More Dependencies, the Better",4,3,https://home.expurple.me/posts/the-more-dependencies-the-better/,https://lobste.rs/s/6iac9q,florianhartung,,2026-12-11 08:46:43,['practices'],6iac9q,hot,lobsters
+CertCheck: Firefox extension to quickly identify websites using ECC P-256,3,9,https://addons.mozilla.org/en-US/firefox/addon/certchecker/,https://lobste.rs/s/eed84d,cameron,,2026-12-11 08:46:43,"['security', 'show']",eed84d,hot,lobsters
+Pure CSS Windows Solitaire (no JavaScript),11,1,https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa,https://lobste.rs/s/mqurj7,carlana,,2026-12-11 08:46:43,['css'],mqurj7,hot,lobsters
+WASM Font Shaper Performance,3,0,https://simoncozens.github.io/wasm-performance/,https://lobste.rs/s/dc06vm,fanf,,2026-12-11 08:46:43,['wasm'],dc06vm,hot,lobsters
