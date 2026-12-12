@@ -4721,3 +4721,17 @@ RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards,7,4,https:/
 Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning,3,0,https://arxiv.org/abs/2509.24372,https://lobste.rs/s/apni1v,ndr,,2026-12-12 04:51:51,['ai'],apni1v,hot,lobsters
 Finding bugs in DuckDB with property-based testing,3,0,https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/,https://lobste.rs/s/oqhqk9,ndr,,2026-12-12 04:51:51,['debugging'],oqhqk9,hot,lobsters
 A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm,3,0,https://eprint.iacr.org/2026/3187,https://lobste.rs/s/yatl0h,ndr,,2026-12-12 04:51:51,['cryptography'],yatl0h,hot,lobsters
+Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond,25,15,https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/,https://lobste.rs/s/z9qzw8,nemoralis,,2026-12-12 21:20:33,"['hardware', 'web']",z9qzw8,hot,lobsters
+Miser: an economical Common Lisp,13,4,https://www.stylewarning.com/posts/miser/,https://lobste.rs/s/ya5mq2,manuel,,2026-12-12 21:20:33,['lisp'],ya5mq2,hot,lobsters
+Common Lisp data structures,9,0,https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/,https://lobste.rs/s/3pawso,silcoon,,2026-12-12 21:20:33,['lisp'],3pawso,hot,lobsters
+EmacsConf 2026,8,0,https://www.emacsconf.org/2026/,https://lobste.rs/s/ocmtxq,Shorden,,2026-12-12 21:20:33,"['emacs', 'event']",ocmtxq,hot,lobsters
+An offline computer fed through a webcam data diode,6,1,https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html,https://lobste.rs/s/3uabp6,robalex,,2026-12-12 21:20:33,['networking'],3uabp6,hot,lobsters
+We can do better than realloc,3,1,https://belkadan.com/blog/2026/12/realloc/,https://lobste.rs/s/6cvngk,carlana,,2026-12-12 21:20:33,['rust'],6cvngk,hot,lobsters
+L4 In Small Pieces,30,0,https://tk.inc/blog/l4-in-small-pieces/,https://lobste.rs/s/nfy9ny,GrayGnome,,2026-12-12 21:20:33,['osdev'],nfy9ny,hot,lobsters
+Software archaeology: a hard-coded check for Hyperterminal in WinExec,7,0,http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/,https://lobste.rs/s/afw8j0,calvin,,2026-12-12 21:20:33,"['reversing', 'windows']",afw8j0,hot,lobsters
+There are two kinds of theorems,3,1,https://blog.plover.com/math/two-kinds-of-theorems.html,https://lobste.rs/s/lzmmd7,hwayne,,2026-12-12 21:20:33,['math'],lzmmd7,hot,lobsters
+Advent of NT 4,3,0,https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html,https://lobste.rs/s/rqretg,indigo,,2026-12-12 21:20:33,['programming'],rqretg,hot,lobsters
+How I compute: an opinionated nerd post for computer nerds,3,0,https://carette.xyz/posts/how_do_i_compute/,https://lobste.rs/s/gfldx6,LucidLynx,,2026-12-12 21:20:33,"['culture', 'linux']",gfldx6,hot,lobsters
+WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?,4,2,https://joshua.hu/chatgpt-fail-loading-firefox,https://lobste.rs/s/cbgc4k,robalex,,2026-12-12 21:20:33,['browsers'],cbgc4k,hot,lobsters
+QEMU is wasting your time,1,0,https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time,https://lobste.rs/s/azkje1,cgenschwap,,2026-12-12 21:20:33,"['nix', 'testing']",azkje1,hot,lobsters
+JXL Art Gallery – JPEG XL,1,0,https://jpegxl.info/art/,https://lobste.rs/s/sc7ltz,jrwren,,2026-12-12 21:20:33,['art'],sc7ltz,hot,lobsters
