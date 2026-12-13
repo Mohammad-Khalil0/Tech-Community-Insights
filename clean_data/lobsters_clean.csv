@@ -4735,3 +4735,9 @@ How I compute: an opinionated nerd post for computer nerds,3,0,https://carette.x
 WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?,4,2,https://joshua.hu/chatgpt-fail-loading-firefox,https://lobste.rs/s/cbgc4k,robalex,,2026-12-12 21:20:33,['browsers'],cbgc4k,hot,lobsters
 QEMU is wasting your time,1,0,https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time,https://lobste.rs/s/azkje1,cgenschwap,,2026-12-12 21:20:33,"['nix', 'testing']",azkje1,hot,lobsters
 JXL Art Gallery – JPEG XL,1,0,https://jpegxl.info/art/,https://lobste.rs/s/sc7ltz,jrwren,,2026-12-12 21:20:33,['art'],sc7ltz,hot,lobsters
+And now we are Rust,8,4,https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089,https://lobste.rs/s/fo3c2p,diktomat,,2026-12-13 10:57:43,"['release', 'rust']",fo3c2p,hot,lobsters
+Stop the STOP CSAM Act,20,0,https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/,https://lobste.rs/s/uw6jqr,hijinks,,2026-12-13 10:57:43,"['law', 'privacy']",uw6jqr,hot,lobsters
+"oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",3,0,https://www.openwall.com/lists/oss-security/2026/12/12/5,https://lobste.rs/s/jcu79h,freddyb,,2026-12-13 10:57:43,"['networking', 'security']",jcu79h,hot,lobsters
+SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers,4,0,https://subjective.work/blog/saenguine/en.html,https://lobste.rs/s/enevyf,refi64,,2026-12-13 10:57:43,"['networking', 'security']",enevyf,hot,lobsters
+microecta: A lightweight library for enumerative program synthesis,4,0,https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/,https://lobste.rs/s/kyod9r,jkoppel,,2026-12-13 10:57:43,"['haskell', 'plt']",kyod9r,hot,lobsters
+A Proof Annotation Language for C#,3,0,https://risemsr.github.io/blog/2026-12-12-palcs/,https://lobste.rs/s/qaesxs,azhenley,,2026-12-13 10:57:43,"['dotnet', 'formalmethods']",qaesxs,hot,lobsters
