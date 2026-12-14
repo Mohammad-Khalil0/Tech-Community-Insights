@@ -18796,3 +18796,29 @@ Critical security update in Home Assistant 2026.12.2,237,158,https://www.home-as
 Zinc: An OCaml Bytecode CPU on FPGA,127,5,https://www.tunbury.org/2026/12/02/zinc-fpga/,2026-12-13 10:57:48.302623
 SSH-only operating system for the Macintosh SE,45,10,https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/,2026-12-13 10:57:48.374528
 "An Agreement with André, and What's Next",33,8,https://rubycentral.org/news/an-agreement-and-whats-next/,2026-12-13 10:57:48.448144
+CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key,120,25,https://nvd.nist.gov/vuln/detail/cve-2026-146431,2026-12-14 02:59:16.323588
+Why I Am Leaving Canonical,174,39,https://vurt.org/articles/leaving-canonical/,2026-12-14 02:59:16.404591
+Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release,389,179,https://gravitylinux.org/blog/m4-release/,2026-12-14 02:59:16.478396
+Ask HN: What are you working on? (December 2026),175,591,https://news.ycombinator.com/item?id=50880426,2026-12-14 02:59:16.547292
+Photographic VR at 30 FPS on a 90 MHz Pentium in 1994,32,4,https://colo.to/vtv.html,2026-12-14 02:59:16.613438
+"At 17, Hannah Cairo Solved a Major Math Mystery (2025)",19,3,https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/,2026-12-14 02:59:16.682633
+Ancient DNA shows no sign of modern dog breeds until the Middle Ages,103,41,https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/,2026-12-14 02:59:16.746777
+Native macOS on OnePlus Pad 2 Pro,127,49,https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md,2026-12-14 02:59:16.813516
+The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth,249,113,https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth,2026-12-14 02:59:16.903624
+First steps on a new server,428,200,https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/,2026-12-14 02:59:16.974497
+A guide through civil court for people who show up alone,106,29,https://free.law/justice-initiatives/litigant-portal/,2026-12-14 02:59:17.042153
+MIT CADR Lisp Machine Emulator in the Browser,24,3,https://stass.github.io/webcadr/,2026-12-14 02:59:17.111391
+Google Fi adds Verizon as a second 5G network,200,140,https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/,2026-12-14 02:59:17.184119
+Be sure to clean up your SPF records when moving hosts,16,0,https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/,2026-12-14 02:59:17.250831
+Ask HN: Best podcasts of 2026?,221,293,https://news.ycombinator.com/item?id=50876124,2026-12-14 02:59:17.314472
+AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors,450,158,https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/,2026-12-14 02:59:17.379146
+Young viewers are rapidly losing interest in AI-made content,48,57,https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/,2026-12-14 02:59:17.446464
+Bild AI (YC W25) Is a Founding Product Engineer,1,0,https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036,2026-12-14 02:59:17.513052
+Blood: A memory-safe systems language,16,12,https://blood-lang.org/,2026-12-14 02:59:17.586218
+I turned my hometown into a 144 km² open world by talking to an old Echo Dot,311,147,https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/,2026-12-14 02:59:17.661671
+Ask HN: What are you optimistic about?,623,1194,https://news.ycombinator.com/item?id=50872798,2026-12-14 02:59:17.728650
+AI is writing the equivalent of the public internet every 15 days,360,241,https://www.sid.ai/research/llm-output-vs-human-text,2026-12-14 02:59:17.825544
+Deterministic BitTorrent Infohashes for Open-Weight Models,260,41,https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md,2026-12-14 02:59:17.921103
+Rust Needs to Decentralize,185,114,https://jyn.dev/rust-needs-to-decentralize/,2026-12-14 02:59:17.990186
+Consider the Lobster (2004) [pdf],125,36,https://www.columbia.edu/~col8/lobsterarticle.pdf,2026-12-14 02:59:18.056022
+Opus and Sonnet keep breaking written rules in skills,113,84,https://ajaychavda.com/blog/turn-off-superpowers-frontier-models,2026-12-14 02:59:18.125782
