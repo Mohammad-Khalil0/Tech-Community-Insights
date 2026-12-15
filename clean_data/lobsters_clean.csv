@@ -4762,3 +4762,19 @@ RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and di
 Optimizing Top-K Per Group Queries in Apache DataFusion,7,0,https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/,https://lobste.rs/s/y2qd5m,eatonphil,,2026-12-14 23:59:41,['databases'],y2qd5m,hot,lobsters
 Kill Your Darlings: Your Network Edge Needs to Go,1,0,https://taggart-tech.com/edge/,https://lobste.rs/s/6rpqex,calvin,,2026-12-14 23:59:41,"['networking', 'security']",6rpqex,hot,lobsters
 Poor man’s dynamic derivations,5,2,https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations,https://lobste.rs/s/6enx6f,vbernat,,2026-12-14 23:59:41,['nix'],6enx6f,hot,lobsters
+MNT Research: AI Policy,47,6,https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html,https://lobste.rs/s/jtfdpl,dgv,,2026-12-15 18:52:21,['practices'],jtfdpl,hot,lobsters
+Go Contributions in the LLM Era,91,26,https://go.dev/blog/llm-era,https://lobste.rs/s/3dxee8,op,,2026-12-15 18:52:21,['go'],3dxee8,hot,lobsters
+The Apparent End Of The Road For Oracle VirtualBox,73,24,https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End,https://lobste.rs/s/wmzyo6,muirrum,,2026-12-15 18:52:21,['virtualization'],wmzyo6,hot,lobsters
+I Already Had OpenSSH,21,2,https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/,https://lobste.rs/s/ag8brs,diktomat,,2026-12-15 18:52:21,['devops'],ag8brs,hot,lobsters
+"Haiku Activity & Contract Report, November 2026",43,2,https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/,https://lobste.rs/s/5ma13f,FedericoSchonborn,,2026-12-15 18:52:21,['osdev'],5ma13f,hot,lobsters
+"NeonTerm - A new terminal emulator for DOS, with support for Unicode",2,2,https://luke8086.dev/neonterm/,https://lobste.rs/s/palqwk,luke8086,,2026-12-15 18:52:21,"['retrocomputing', 'unix']",palqwk,hot,lobsters
+Has TV firmware been optimised to illegitimately pass reviewer tests?,12,3,https://www.youtube.com/watch?v=1Lka-hNXP74,https://lobste.rs/s/wagqkp,juliethefoxcoon,,2026-12-15 18:52:21,"['reversing', 'video']",wagqkp,hot,lobsters
+building a query system,7,0,https://bal-e.org/speed/krabby/2026/building-a-query-system/,https://lobste.rs/s/yoxodf,mrnossiom,,2026-12-15 18:52:21,"['compilers', 'rust']",yoxodf,hot,lobsters
+apfmt: A Pretty Expressive Rust formatter,24,4,https://spirali.github.io/blog/apfmt/,https://lobste.rs/s/cj2gt3,epidemian,,2026-12-15 18:52:21,['rust'],cj2gt3,hot,lobsters
+FreeBSD 15.2,10,0,https://www.freebsd.org/releases/15.2R/relnotes/,https://lobste.rs/s/1djqez,dgv,,2026-12-15 18:52:21,"['freebsd', 'release']",1djqez,hot,lobsters
+I Spent the Weekend Cloning IRC to the Gemini Protocol,17,0,https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol,https://lobste.rs/s/o0mw1w,wgx,,2026-12-15 18:52:21,['retrocomputing'],o0mw1w,hot,lobsters
+PSA: Upcoming changes to default text format in Qt,7,0,https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt,https://lobste.rs/s/esouei,rcalixte,,2026-12-15 18:52:21,"['design', 'graphics', 'security']",esouei,hot,lobsters
+Better Software Conference 2026,4,3,https://bettersoftwareconference.com,https://lobste.rs/s/0cbxbg,makishimu,,2026-12-15 18:52:21,"['event', 'programming']",0cbxbg,hot,lobsters
+Fast Software Rendered 3D Graphics in an Interpreted Language,6,0,https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/,https://lobste.rs/s/byaiiw,MatheusRich,,2026-12-15 18:52:21,"['games', 'performance']",byaiiw,hot,lobsters
+Open call: €10-€60 million programme for entrepreneurial tech and science leaders,12,1,https://nadi.nl/open-call,https://lobste.rs/s/6iodxx,michiel,,2026-12-15 18:52:21,"['finance', 'job', 'science']",6iodxx,hot,lobsters
+Big Dumb Networks,3,0,https://ispcol.potaroo.net/2026-12/bdn.html,https://lobste.rs/s/ngnp18,fanf,,2026-12-15 18:52:21,['networking'],ngnp18,hot,lobsters
