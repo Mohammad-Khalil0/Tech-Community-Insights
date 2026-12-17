@@ -4806,3 +4806,7 @@ Faster Program Loading on Linux,10,1,https://arxiv.org/abs/2612.23814,https://lo
 The end of Anna's Archive,7,1,https://annas-archive.gl/,https://lobste.rs/s/mpr6jg,abrambleninja,,2026-12-17 04:00:30,['culture'],mpr6jg,hot,lobsters
 MariaDB Post-Auth RCE,3,0,https://brosu.dev/posts/mariadb-postauth-rce/,https://lobste.rs/s/j1j1k4,Helithumper,,2026-12-17 04:00:30,"['databases', 'security']",j1j1k4,hot,lobsters
 Upcoming Critical PHP Security Release,2,1,https://www.php.net/archive/2026.php#2026-12-16-1,https://lobste.rs/s/ir1lv5,ggpsv,,2026-12-17 04:00:30,"['php', 'security']",ir1lv5,hot,lobsters
+"RIP, Kovacs",14,0,https://aphyr.com/posts/432-rip-kovacs,https://lobste.rs/s/ofn27w,pgr0ss,,2026-12-17 12:08:34,"['culture', 'linux']",ofn27w,hot,lobsters
+Exploring CPU Caches,4,0,https://david.alvarezrosa.com/posts/exploring-cpu-caches/,https://lobste.rs/s/z7biov,vbernat,,2026-12-17 12:08:34,['performance'],z7biov,hot,lobsters
+How and when to guix pull like a pro,2,0,https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html,https://lobste.rs/s/e3jb0f,FedericoSchonborn,,2026-12-17 12:08:34,['nix'],e3jb0f,hot,lobsters
+LSX - the first UNIX on a Microprocessor,1,0,https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor,https://lobste.rs/s/gbk6vu,lproven,,2026-12-17 12:08:34,"['historical', 'osdev', 'unix']",gbk6vu,hot,lobsters
