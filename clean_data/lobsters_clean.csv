@@ -4799,3 +4799,10 @@ A native API for Linux configuration: varlink + systemd,2,1,https://lwn.net/Subs
 Termina: a lightweight Warp-style terminal,1,0,https://lyra-website.avrame.workers.dev/blog/termina/,https://lobste.rs/s/nn74rz,avi_e,,2026-12-16 20:38:40,"['programming', 'show']",nn74rz,hot,lobsters
 "Nftables, named sets, and counting things (some notes)",5,0,https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters,https://lobste.rs/s/lo7f9k,ggpsv,,2026-12-16 20:38:40,"['linux', 'networking']",lo7f9k,hot,lobsters
 HeimdallOS: why we forked Talos Linux,1,0,https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e,https://lobste.rs/s/kcftxg,rwdf,,2026-12-16 20:38:40,"['linux', 'release']",kcftxg,hot,lobsters
+Feed readers have design issues,22,10,https://dynomight.net/feed-readers/,https://lobste.rs/s/0tev1o,dynomight,,2026-12-17 04:00:30,['design'],0tev1o,hot,lobsters
+X.Org Server 26.1 Released (First Major In Five Years),14,0,https://www.phoronix.com/news/X.Org-Server-26.1,https://lobste.rs/s/magmwz,alemi,,2026-12-17 04:00:30,['linux'],magmwz,hot,lobsters
+CVE-2026-145930 Dirty Wrap: Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6,12,0,https://seclists.org/oss-sec/2026/q4/1214,https://lobste.rs/s/vimp76,DeepLogin,,2026-12-17 04:00:30,"['linux', 'security']",vimp76,hot,lobsters
+Faster Program Loading on Linux,10,1,https://arxiv.org/abs/2612.23814,https://lobste.rs/s/csoobw,typesanitizer,,2026-12-17 04:00:30,"['linux', 'performance']",csoobw,hot,lobsters
+The end of Anna's Archive,7,1,https://annas-archive.gl/,https://lobste.rs/s/mpr6jg,abrambleninja,,2026-12-17 04:00:30,['culture'],mpr6jg,hot,lobsters
+MariaDB Post-Auth RCE,3,0,https://brosu.dev/posts/mariadb-postauth-rce/,https://lobste.rs/s/j1j1k4,Helithumper,,2026-12-17 04:00:30,"['databases', 'security']",j1j1k4,hot,lobsters
+Upcoming Critical PHP Security Release,2,1,https://www.php.net/archive/2026.php#2026-12-16-1,https://lobste.rs/s/ir1lv5,ggpsv,,2026-12-17 04:00:30,"['php', 'security']",ir1lv5,hot,lobsters
