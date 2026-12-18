@@ -4821,3 +4821,10 @@ Mojo v1.3.0,3,0,https://mojolang.org/releases/v1.3.0/,https://lobste.rs/s/kzymf0
 "Offpunk, an offline-first command-line browser",2,0,https://offpunk.net/index.html,https://lobste.rs/s/q7ksw3,sloanelybutsurely,,2026-12-17 21:39:10,['browsers'],q7ksw3,hot,lobsters
 Universal Pairing of Machines,1,0,https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/,https://lobste.rs/s/fvgs0q,solomon,,2026-12-17 21:39:10,"['formalmethods', 'plt']",fvgs0q,hot,lobsters
 "Detailed View of iOS Storage, including System Data",9,0,https://sebastian.io/blog/tracking-ios-storage-system-data,https://lobste.rs/s/u5yevo,prattmic,,2026-12-17 21:39:10,['ios'],u5yevo,hot,lobsters
+5 years and 100Gb of offline web browsing,11,0,https://ploum.net/2026-12-17-5years-offpunk.html,https://lobste.rs/s/fwhrhu,robalex,,2026-12-18 03:22:45,"['browsers', 'web']",fwhrhu,hot,lobsters
+"Go, 256-bit ECC, and Post-Quantum Cryptography",5,0,https://go.dev/blog/go-256ecc-pqc,https://lobste.rs/s/svsxo4,alurm,,2026-12-18 03:22:45,"['cryptography', 'go']",svsxo4,hot,lobsters
+Renovate celebrates its 10th anniversary,2,0,https://www.mend.io/blog/mend-renovate-10th-anniversary/,https://lobste.rs/s/u1kntt,JamieTanna,,2026-12-18 03:22:45,['release'],u1kntt,hot,lobsters
+Advent of Kludge,5,1,https://aoeu.us/advent-of-kludge/,https://lobste.rs/s/exmgsj,aoeu,,2026-12-18 03:22:45,"['programming', 'satire', 'show']",exmgsj,hot,lobsters
+Enforcing causally-ordered message delivery on the sender’s side,2,1,https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/,https://lobste.rs/s/kmf9sr,gavinmorrow,,2026-12-18 03:22:45,['distributed'],kmf9sr,hot,lobsters
+macOS securityd hands the System keychain master key to any process,3,0,https://seriot.ch/security/macos_securityd_system.html,https://lobste.rs/s/qfliod,videah,,2026-12-18 03:22:45,"['mac', 'security']",qfliod,hot,lobsters
+Rendering mermaid diagrams with Lustre,4,0,https://blog.kacaii.dev/3n46vsd6u3k2t,https://lobste.rs/s/6hs1qz,crowdhailer,,2026-12-18 03:22:45,['gleam'],6hs1qz,hot,lobsters
