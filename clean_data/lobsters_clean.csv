@@ -4855,3 +4855,8 @@ byhand.website,6,1,https://byhand.website/,https://lobste.rs/s/vm4z4s,FedericoSc
 "The internet didn't get worse, you just got old",4,4,https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/,https://lobste.rs/s/hhe2zb,gerikson,,2026-12-19 11:16:34,['culture'],hhe2zb,hot,lobsters
 Concurrency in the Linux IP stack using RSS and IP fragmentation,1,0,https://projectzero.google/2026/12/linux-ip-concurrency.html,https://lobste.rs/s/iz3or3,fanf,,2026-12-19 11:16:34,"['linux', 'networking', 'security']",iz3or3,hot,lobsters
 XMPP Channel Binding,1,1,https://blog.prosody.im/channel-binding/,https://lobste.rs/s/vvvp9q,raven,,2026-12-19 11:16:34,['security'],vvvp9q,hot,lobsters
+Now you can change GNOME default terminal,10,5,https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/,https://lobste.rs/s/ix3r0y,alemi,,2026-12-19 16:18:35,['linux'],ix3r0y,hot,lobsters
+Progress on Fearless SIMD since v1.0,3,0,https://linebender.org/blog/progress-since-fearless-simd-1-0/,https://lobste.rs/s/jlmio2,itamarst,,2026-12-19 16:18:35,"['performance', 'rust']",jlmio2,hot,lobsters
+Semantic Versioning is Dead,1,2,https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html,https://lobste.rs/s/rzpbu5,andreynering,,2026-12-19 16:18:35,"['programming', 'vcs']",rzpbu5,hot,lobsters
+Go vs Rust: What happens under the hood,1,0,https://planetscale.com/blog/go-vs-rust,https://lobste.rs/s/obcrco,shraddhaag,,2026-12-19 16:18:35,"['go', 'rust']",obcrco,hot,lobsters
+SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry,1,0,https://arxiv.org/abs/2612.22869,https://lobste.rs/s/gigi1h,ndr,,2026-12-19 16:18:35,['formalmethods'],gigi1h,hot,lobsters
