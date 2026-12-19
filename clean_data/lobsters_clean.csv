@@ -4860,3 +4860,6 @@ Progress on Fearless SIMD since v1.0,3,0,https://linebender.org/blog/progress-si
 Semantic Versioning is Dead,1,2,https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html,https://lobste.rs/s/rzpbu5,andreynering,,2026-12-19 16:18:35,"['programming', 'vcs']",rzpbu5,hot,lobsters
 Go vs Rust: What happens under the hood,1,0,https://planetscale.com/blog/go-vs-rust,https://lobste.rs/s/obcrco,shraddhaag,,2026-12-19 16:18:35,"['go', 'rust']",obcrco,hot,lobsters
 SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry,1,0,https://arxiv.org/abs/2612.22869,https://lobste.rs/s/gigi1h,ndr,,2026-12-19 16:18:35,['formalmethods'],gigi1h,hot,lobsters
+Are we over Electron yet?,8,2,https://areweoverelectronyet.com,https://lobste.rs/s/pxroda,lr0,,2026-12-19 20:45:09,"['javascript', 'web']",pxroda,hot,lobsters
+Linear scan register allocation in Datalog,6,0,https://bernsteinbear.com/blog/lsra-datalog/,https://lobste.rs/s/bc8opq,russel,,2026-12-19 20:45:09,"['compilers', 'logiclangs']",bc8opq,hot,lobsters
+Deploying a payphone on a tiny Pacific Island for fun and zero profit,4,0,https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/,https://lobste.rs/s/0tsgpr,jummo,,2026-12-19 20:45:09,['networking'],0tsgpr,hot,lobsters
