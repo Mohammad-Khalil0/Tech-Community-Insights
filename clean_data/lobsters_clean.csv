@@ -4903,3 +4903,8 @@ rammux: Why We Wrote Our Own TCP Multiplexer,1,0,https://metalbear.com/blog/ramm
 Piloting a speed limit on AI self-improvement,2,0,https://www.anthropic.com/news/piloting-a-speed-limit,https://lobste.rs/s/6k4pys,arcade,,2026-12-22 05:05:03,['ai'],6k4pys,hot,lobsters
 C Appreciation: curl,2,0,https://aartaka.me/curl.html,https://lobste.rs/s/m8pr2h,abhin4v,,2026-12-22 05:05:03,['c'],m8pr2h,hot,lobsters
 Curl 2026 unwrapped with graphs,1,0,https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/,https://lobste.rs/s/xplxoo,dhruvp,,2026-12-22 05:05:03,['programming'],xplxoo,hot,lobsters
+AI in programming languages theory: a position paper,8,0,https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf,https://lobste.rs/s/azcrgi,gasche,,2026-12-22 13:14:46,"['pdf', 'plt']",azcrgi,hot,lobsters
+The Joy of Missing Out,18,3,https://luminousmen.com/post/the-joy-of-missing-out/,https://lobste.rs/s/givqzm,aggsol,,2026-12-22 13:14:46,['philosophy'],givqzm,hot,lobsters
+The Small Website Discoverability Crisis,8,2,https://www.marginalia.nu/log/19-website-discoverability-crisis,https://lobste.rs/s/pvn3lv,joshleeb,,2026-12-22 13:14:46,['culture'],pvn3lv,hot,lobsters
+Investigating Pangram's false positives and building my own AI detector,3,1,https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/,https://lobste.rs/s/efuanp,pl,,2026-12-22 13:14:46,['ai'],efuanp,hot,lobsters
+Literate Programming in the Large (2013),1,0,https://youtu.be/Av0PQDVTP4A,https://lobste.rs/s/uyapb4,ontouchstart,,2026-12-22 13:14:46,"['historical', 'lisp', 'math', 'video']",uyapb4,hot,lobsters
