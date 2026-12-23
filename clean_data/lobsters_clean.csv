@@ -4921,3 +4921,6 @@ Meteorology: Countercyclical Diurnal Cycles,3,0,https://matttproud.com/blog/post
 Addressing Head-of-Line Blocking in Raft,2,0,https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html,https://lobste.rs/s/jxhvfl,matthewkim,,2026-12-22 22:39:42,"['databases', 'distributed']",jxhvfl,hot,lobsters
 Jiggle physics in Excel,1,1,https://www.youtube.com/watch?v=2v4gI2tIaNg,https://lobste.rs/s/r16ajs,linkdd,,2026-12-22 22:39:42,"['programming', 'video']",r16ajs,hot,lobsters
 Reconstructing Transducers,1,0,https://jnkr.tech/blog/reconstructing-transducers,https://lobste.rs/s/v16gk7,josephjnk,,2026-12-22 22:39:42,"['javascript', 'performance']",v16gk7,hot,lobsters
+Fast ISO Week Date Algorithms,3,0,https://www.benjoffe.com/fast-iso-week-date,https://lobste.rs/s/lixxuc,fanf,,2026-12-23 04:11:12,"['math', 'performance']",lixxuc,hot,lobsters
+Executable PNGs for bare-metal Piet programs,1,0,https://goliath32.com/blog/piet.html,https://lobste.rs/s/zlmtd2,goliath,,2026-12-23 04:11:12,"['art', 'osdev']",zlmtd2,hot,lobsters
+tufazip: Learning to Compress a Billion Bytes of Wikipedia,2,0,https://tufalabs.ai/research/tufazip/,https://lobste.rs/s/vvmqgf,kerollmops,,2026-12-23 04:11:12,"['ai', 'compsci']",vvmqgf,hot,lobsters
