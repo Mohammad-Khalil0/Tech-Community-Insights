@@ -4948,3 +4948,10 @@ Lock SSH keys to your laptop by using its Trusted Platform Module,6,0,https://mk
 Idno 2.0: A community platform for the modern open web,6,1,https://werd.io/introducing-idno-2-0/,https://lobste.rs/s/4pd2lq,robalex,,2026-12-24 12:59:41,"['culture', 'release']",4pd2lq,hot,lobsters
 The Scene web-series,1,0,https://archive.org/details/the_scene_season_1,https://lobste.rs/s/u6xqh9,bsandro,,2026-12-24 12:59:41,"['culture', 'video']",u6xqh9,hot,lobsters
 Database theory in Lean · DBLib,0,1,https://databasetheory.github.io/DBLib/,https://lobste.rs/s/lg98sw,ttanay,,2026-12-24 12:59:41,"['databases', 'formalmethods']",lg98sw,hot,lobsters
+backdoor in upstream anacron since Dec 2025,43,5,https://www.openwall.com/lists/oss-security/2026/12/24/12,https://lobste.rs/s/4fbd1w,dzwdz,,2026-12-24 22:22:29,['security'],4fbd1w,hot,lobsters
+Announcing Rust 1.101.0,41,3,https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/,https://lobste.rs/s/ccll5t,ettolrach,,2026-12-24 22:22:29,"['release', 'rust']",ccll5t,hot,lobsters
+Gram 3.8.0 released,46,0,https://gram-editor.com/posts/release-3.8.0/,https://lobste.rs/s/pct003,FedericoSchonborn,,2026-12-24 22:22:29,['editors'],pct003,hot,lobsters
+mGBA 0.11.0,27,0,https://mgba.io/2026/12/23/mgba-0.11.0/,https://lobste.rs/s/zofm3d,FedericoSchonborn,,2026-12-24 22:22:29,"['games', 'retrocomputing']",zofm3d,hot,lobsters
+Rendering HTML with SXML and GNU Guile (2015),9,3,https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html,https://lobste.rs/s/re3mmm,FedericoSchonborn,,2026-12-24 22:22:29,"['lisp', 'web']",re3mmm,hot,lobsters
+TheA1200 from a power user's perspective,5,0,https://datagubbe.se/emu1200/,https://lobste.rs/s/de2kev,classichasclass,,2026-12-24 22:22:29,"['retrocomputing', 'virtualization']",de2kev,hot,lobsters
+Unlocking the power of SQLite with coffi (JDK 22 FFI),1,0,https://www.youtube.com/watch?v=xZ8RDsTFksg,https://lobste.rs/s/vhwecq,andersmurphy,,2026-12-24 22:22:29,"['clojure', 'databases', 'java', 'video']",vhwecq,hot,lobsters
