@@ -4963,3 +4963,10 @@ New Floating Point Parsing/Formatting Implementation,4,0,https://ziglang.org/dev
 What if I told you Matrix can be 100% metadata private?,2,0,https://matrix.org/blog/2026/12/24/metadata-private-matrix/,https://lobste.rs/s/aawbfo,arathorn,,2026-12-25 03:58:44,['distributed'],aawbfo,hot,lobsters
 Scheme Index (R7RS large + SRFIs),2,1,https://scheme-index.aartaka.me/r7rs_all.html,https://lobste.rs/s/rov17e,FedericoSchonborn,,2026-12-25 03:58:44,"['api', 'lisp']",rov17e,hot,lobsters
 AI agents look a lot like malware,4,0,https://www.youtube.com/watch?v=YgsgyhA4LpU,https://lobste.rs/s/5ndm0d,dgv,,2026-12-25 03:58:44,"['privacy', 'video']",5ndm0d,hot,lobsters
+IRC docs and links,19,3,https://ircdocs.horse/,https://lobste.rs/s/zkkjzg,FedericoSchonborn,,2026-12-25 12:52:48,['networking'],zkkjzg,hot,lobsters
+My vibe-coded Go WiFi supplicant gets me online,7,1,https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/,https://lobste.rs/s/bbzmrx,stapelberg,,2026-12-25 12:52:48,"['go', 'networking']",bbzmrx,hot,lobsters
+New Tokamak Visual Style Shown For KDE Plasma - Phoronix,12,7,https://www.phoronix.com/news/KDE-Tokamak-Design-Style,https://lobste.rs/s/7vpva4,benj,,2026-12-25 12:52:48,"['design', 'linux']",7vpva4,hot,lobsters
+ZeroTier data security incident,5,1,https://status.zerotier.com/posts/details/PEAUZTB,https://lobste.rs/s/folnqa,benoliver999,,2026-12-25 12:52:48,['security'],folnqa,hot,lobsters
+I built a live commentator for my kids' table hockey game,2,0,https://simedw.com/2026/12/23/tinyrink-ice-hockey/,https://lobste.rs/s/oyfp7p,mtlynch,,2026-12-25 12:52:48,['mobile'],oyfp7p,hot,lobsters
+Writing an ASan Runtime in Zig #0,5,0,https://dzfrias.dev/blog/asan-zig-0/,https://lobste.rs/s/qfsoht,FedericoSchonborn,,2026-12-25 12:52:48,['zig'],qfsoht,hot,lobsters
+Distrobox 2.0.0 released (rewritten in Go),1,0,https://www.phoronix.com/news/Distrobox-2.0-Released,https://lobste.rs/s/ybywia,alemi,,2026-12-25 12:52:48,"['linux', 'release']",ybywia,hot,lobsters
