@@ -4955,3 +4955,11 @@ mGBA 0.11.0,27,0,https://mgba.io/2026/12/23/mgba-0.11.0/,https://lobste.rs/s/zof
 Rendering HTML with SXML and GNU Guile (2015),9,3,https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html,https://lobste.rs/s/re3mmm,FedericoSchonborn,,2026-12-24 22:22:29,"['lisp', 'web']",re3mmm,hot,lobsters
 TheA1200 from a power user's perspective,5,0,https://datagubbe.se/emu1200/,https://lobste.rs/s/de2kev,classichasclass,,2026-12-24 22:22:29,"['retrocomputing', 'virtualization']",de2kev,hot,lobsters
 Unlocking the power of SQLite with coffi (JDK 22 FFI),1,0,https://www.youtube.com/watch?v=xZ8RDsTFksg,https://lobste.rs/s/vhwecq,andersmurphy,,2026-12-24 22:22:29,"['clojure', 'databases', 'java', 'video']",vhwecq,hot,lobsters
+I Got an E-Ink Keychain Thing,18,1,https://abhi.now/blog/an-eink-keychain-thing/,https://lobste.rs/s/tb7z1m,abhigyantrips,,2026-12-25 03:58:44,['hardware'],tb7z1m,hot,lobsters
+Roc is sans-io,16,0,https://arjunbajaj.com/roc-is-sans-io/,https://lobste.rs/s/dwk7u1,asymmetric,,2026-12-25 03:58:44,['programming'],dwk7u1,hot,lobsters
+"Anacron was backdoored, what now",4,0,https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/,https://lobste.rs/s/gblpaf,nogweii,,2026-12-25 03:58:44,"['practices', 'security']",gblpaf,hot,lobsters
+AirDrop Me If You Can,6,1,https://calif.io/research/airdrop,https://lobste.rs/s/vzghrd,vaguelytagged,,2026-12-25 03:58:44,['security'],vzghrd,hot,lobsters
+New Floating Point Parsing/Formatting Implementation,4,0,https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24,https://lobste.rs/s/qigwbm,FedericoSchonborn,,2026-12-25 03:58:44,['zig'],qigwbm,hot,lobsters
+What if I told you Matrix can be 100% metadata private?,2,0,https://matrix.org/blog/2026/12/24/metadata-private-matrix/,https://lobste.rs/s/aawbfo,arathorn,,2026-12-25 03:58:44,['distributed'],aawbfo,hot,lobsters
+Scheme Index (R7RS large + SRFIs),2,1,https://scheme-index.aartaka.me/r7rs_all.html,https://lobste.rs/s/rov17e,FedericoSchonborn,,2026-12-25 03:58:44,"['api', 'lisp']",rov17e,hot,lobsters
+AI agents look a lot like malware,4,0,https://www.youtube.com/watch?v=YgsgyhA4LpU,https://lobste.rs/s/5ndm0d,dgv,,2026-12-25 03:58:44,"['privacy', 'video']",5ndm0d,hot,lobsters
