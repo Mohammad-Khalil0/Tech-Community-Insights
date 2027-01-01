@@ -10,8 +10,8 @@ COMPREHENSIVE ANALYSIS REPORT
 5. **Title Length Impact**: Correlation between title length and engagement: 0.02
 
  SUMMARY STATISTICS:
--Total Posts Analyzed: 17676
--Platform Distribution: {'hacker_news': 12576, 'lobsters': 5100}
+-Total Posts Analyzed: 17708
+-Platform Distribution: {'hacker_news': 12601, 'lobsters': 5107}
 -Average Upvotes: 83.0
 -Average Comments: 40.9
 -Maximum Upvotes: 2643
