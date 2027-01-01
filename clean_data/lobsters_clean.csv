@@ -5094,3 +5094,8 @@ Anchorsort: Simple Stable In-Place O(n log n) Sorting,3,0,https://orlp.net/blog/
 Bracket Abstraction over Combinator Graphs,3,0,https://www.krook.dev/posts/graphbracket/post.html,https://lobste.rs/s/cdtviq,athas,,2026-12-31 22:59:29,"['haskell', 'plt', 'programming']",cdtviq,hot,lobsters
 Cookies refreshed: RFC 10025,7,0,https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/,https://lobste.rs/s/yvvcny,ndr,,2027-01-01 04:46:35,['networking'],yvvcny,hot,lobsters
 Contributing to Firefox in 2026,4,2,https://sajidanwar.com/blog/2026/contributing-to-firefox/,https://lobste.rs/s/eh6zyr,freddyb,,2027-01-01 04:46:35,"['browsers', 'css']",eh6zyr,hot,lobsters
+Keeping SSH keys off my laptop,8,8,https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/,https://lobste.rs/s/qythxe,ndr,,2027-01-01 14:14:50,['security'],qythxe,hot,lobsters
+"How software development lost its way, and how we can continue to make serious software",8,7,https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/,https://lobste.rs/s/wptag8,radex,,2027-01-01 14:14:50,"['culture', 'programming']",wptag8,hot,lobsters
+Solving Advent of Code “Amplification Circuit” in Co,1,0,https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/,https://lobste.rs/s/hfeqfj,abhin4v,,2027-01-01 14:14:50,['programming'],hfeqfj,hot,lobsters
+"Functor, Applicative, Monad",1,0,https://vitez.me/functor-applicative-monad,https://lobste.rs/s/m0faiw,abhin4v,,2027-01-01 14:14:50,['haskell'],m0faiw,hot,lobsters
+Supporting UTF-16/32 in ClickHouse,1,0,https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support,https://lobste.rs/s/4exoau,hp77,,2027-01-01 14:14:50,['databases'],4exoau,hot,lobsters
