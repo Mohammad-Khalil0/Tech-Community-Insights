@@ -5107,3 +5107,11 @@ A Hash Table for Data-Intensive Work,1,1,https://consurgent.net/blog/2026-12-31-
 A Lean introduction to dependent types,1,0,https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/,https://lobste.rs/s/qnnvqr,aphaelion,,2027-01-01 23:02:56,['plt'],qnnvqr,hot,lobsters
 pg_statement_rollback v1.7 has been released,1,0,https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/,https://lobste.rs/s/kffs8c,ndr,,2027-01-01 23:02:56,['databases'],kffs8c,hot,lobsters
 The synthesis of algorithmic systems (1966),5,0,https://dl.acm.org/doi/10.1145/1283920.1283921,https://lobste.rs/s/q122zg,ontouchstart,,2027-01-02 04:14:06,"['historical', 'plt', 'programming']",q122zg,hot,lobsters
+Blood language: More sweat and tears than proper benchmarking,19,6,https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1,https://lobste.rs/s/g72n30,gbr,,2027-01-02 12:51:00,['programming'],g72n30,hot,lobsters
+Thunderbolt: a runtime for the Bolt scripting language,9,2,https://sr.ht/~sircmpwn/thunderbolt/,https://lobste.rs/s/kujhxj,dirk,,2027-01-02 12:51:00,"['plt', 'release']",kujhxj,hot,lobsters
+How and why Windows 3.1 used VGA latches to draw window outlines,6,1,https://www.vidarholen.net/contents/blog/vga-latches/,https://lobste.rs/s/l2ci2i,nortti,,2027-01-02 12:51:00,['retrocomputing'],l2ci2i,hot,lobsters
+a busy three months,10,0,https://bal-e.org/speed/krabby/2027/a-busy-three-months/,https://lobste.rs/s/srglcb,fanf,,2027-01-02 12:51:00,['rust'],srglcb,hot,lobsters
+A SpaceX Odyssey: Hacking the Starlink User Terminal,2,0,https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal,https://lobste.rs/s/ju2ymr,dancer,,2027-01-02 12:51:00,"['linux', 'security', 'video']",ju2ymr,hot,lobsters
+6K Monitors,1,0,https://etbe.coker.com.au/2027/01/01/6k-monitors/,https://lobste.rs/s/dpyq51,jeanthomas,,2027-01-02 12:51:00,['hardware'],dpyq51,hot,lobsters
+credcheck v6.1 has been released,1,0,https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/,https://lobste.rs/s/zuu3nm,ndr,,2027-01-02 12:51:00,"['databases', 'security']",zuu3nm,hot,lobsters
+Savia 84LP homebrew Z80 trainer,1,0,https://alex-j-lowry.github.io/savia84l.html,https://lobste.rs/s/jyylr5,classichasclass,,2027-01-02 12:51:00,"['hardware', 'retrocomputing']",jyylr5,hot,lobsters
